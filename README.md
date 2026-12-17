@@ -1,11 +1,23 @@
-<div align="center">
+# AUREVIA — Luxury Perfume Boutique
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A mobile-first luxury fragrance e-commerce storefront built with React, Vite, Tailwind CSS v4, Framer Motion, React Router, and Supabase.
 
-  <h1>Built with AI Studio</h2>
+## Key Capabilities
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Mobile-First Editorial Design**: Warm ivory (`#F7F1E8`), champagne (`#E9D7BD`), soft beige (`#D9C3A5`), muted gold (`#A98455`), and dark espresso (`#29231F`) paired with `Playfair Display` and `DM Sans`.
+- **Three Dedicated Shopping Formats**:
+  - **Perfume Decants**: Interactive `5ml`, `8ml`, and `10ml` size selectors with per-size pricing and offer pricing.
+  - **Full Bottles**: Original bottle sizes, regular and offer pricing, and instant availability status.
+  - **Combo Packs**: Included perfumes list, total volume, original combined price comparison, and bundle savings.
+- **Four Categories**: `Men`, `Women`, `Unisex`, and `Combo Packs`.
+- **WhatsApp Concierge Ordering**: Pre-filled enquiry messages carrying product name, brand, format, selected size or combo contents, and listed price using the configurable store WhatsApp number.
+- **Owner Admin Studio (`/admin`)**: Add, edit, and delete fragrances, upload images, manage decant sizes and combo packs, configure special offers, and update WhatsApp/announcement settings.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Quick Start
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+See [SETUP.md](./SETUP.md) for Supabase schema migration, environment variables, and Cloudflare Pages deployment.
